@@ -34,7 +34,7 @@
 1. Hello World 動作確認
 
     ```
-    # docker-compose exec app go run main.go
+    # docker-compose exec app go run hello.go
     ```
 
     「Hello, World!」が表示されることを確認。
