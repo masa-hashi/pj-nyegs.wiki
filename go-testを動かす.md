@@ -4,7 +4,7 @@ docker環境起動後に、以下のコマンドを実行するとTESTが走行�
 ```
 docker-compose exec app go test -v ./hello
 ```
-以下、実施結果(OK:2 NG:1)
+以下、実施結果(OK:2 NG:1の例)
 ```
 === RUN   TestHelloJapanease
     TestHelloJapanease: hello_test.go:14: TestHello End.
