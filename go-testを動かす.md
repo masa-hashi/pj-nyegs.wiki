@@ -1,5 +1,6 @@
 
-以下のコマンドを実行するとTESTが走行する。
+docker環境起動後に、以下のコマンドを実行するとTESTが走行する。
+
 ```
 docker-compose exec app go test -v ./hello
 ```
