@@ -1,6 +1,6 @@
-## HttpServerとして動かす
+## Golangフレームワークechoサーバとして動かす
 
-docker起動でhttpServerとしてhttpServer.goが実行されているため、
+docker起動時にechoフレームワークを利用したmain.goが実行されるため、
 
 以下のコマンドでアクセス可能な状態となる。
 
